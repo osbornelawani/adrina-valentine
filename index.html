@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Osborne ❤️ Adrina</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="bg-glow"></div>
+  <div class="butterflies" id="butterflies"></div>
+
+  <!-- Music Player -->
+  <div class="music-bar">
+    <button class="btn small primary" id="musicBtn">▶ Play Music</button>
+    <p class="music-note">For Adrina 🎶</p>
+    <audio id="bgMusic" loop>
+      <source src="song.mp3" type="audio/mpeg" />
+    </audio>
+  </div>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="tag">A Valentine Mini Website</p>
+      <h1>Adrina Maseko <span>❤️</span></h1>
+      <h2>From Osborne Lawani</h2>
+
+      <p class="subtitle">
+        I made this just for you — soft, romantic, and full of love.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn primary" href="#poem">Lyrics Poem</a>
+        <a class="btn" href="#gallery">Gallery</a>
+        <a class="btn" href="#games">Choose & Reveal</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Countdown -->
+    <section class="card">
+      <h3>⏳ Countdown to Valentine’s Day</h3>
+      <p class="section-note">Every second brings me closer to you.</p>
+
+      <div class="countdown">
+        <div class="time-box">
+          <span id="days">00</span>
+          <small>Days</small>
+        </div>
+        <div class="time-box">
+          <span id="hours">00</span>
+          <small>Hours</small>
+        </div>
+        <div class="time-box">
+          <span id="mins">00</span>
+          <small>Minutes</small>
+        </div>
+        <div class="time-box">
+          <span id="secs">00</span>
+          <small>Seconds</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- POEM (Spotify Lyrics Style) -->
+    <section id="poem" class="card">
+      <div class="poem-head">
+        <div>
+          <h3>🎧 Lyrics Poem</h3>
+          <p class="section-note">Press play. Let it read like a love song.</p>
+        </div>
+
+        <div class="poem-controls">
+          <button class="btn small primary" id="poemPlay">▶ Play</button>
+          <button class="btn small" id="poemPause">⏸ Pause</button>
+          <button class="btn small" id="poemRestart">↺ Restart</button>
+        </div>
+      </div>
+
+      <div class="lyrics-box" id="lyricsBox">
+        <!-- STANZA 1 -->
+        <div class="stanza">
+          <p class="lyric">Bees are humming 🐝</p>
+          <p class="lyric">Birds are singing 🕊️</p>
+          <p class="lyric">Horses neighing 🐎</p>
+          <p class="lyric">As we swiftly ride 👩‍❤️‍👨</p>
+          <p class="lyric">this love chariot 🏇</p>
+        </div>
+
+        <!-- STANZA 2 -->
+        <div class="stanza">
+          <p class="lyric">Oceans will all dry up 💧</p>
+          <p class="lyric">Mountains will flatten out 🏔️</p>
+          <p class="lyric">The moonlight will fade 🌝</p>
+          <p class="lyric">But my love for you, girl 🤩</p>
+          <p class="lyric">forever endures like time ⌚</p>
+        </div>
+
+        <!-- STANZA 3 -->
+        <div class="stanza">
+          <p class="lyric">Your body, a hot furnace 🔥</p>
+          <p class="lyric">Melts my golden heart 🪙</p>
+          <p class="lyric">Purges clean all glooms 🥲</p>
+          <p class="lyric">New eternal flowers blossom 🌹</p>
+          <p class="lyric">as we make death our ransom</p>
+        </div>
+
+        <!-- STANZA 4 -->
+        <div class="stanza">
+          <p class="lyric">My heart is heavily tied 🫀</p>
+          <p class="lyric">My soul is deeply intertwined 💝</p>
+          <p class="lyric">By your diamond cords, like air</p>
+          <p class="lyric">Not seen or touched 👀👋</p>
+          <p class="lyric">But always felt wherever I go ❤️</p>
+        </div>
+
+        <!-- STANZA 5 -->
+        <div class="stanza">
+          <p class="lyric">Your gaze freezes time itself 🥶</p>
+          <p class="lyric">Takes me to outer space 🚀</p>
+          <p class="lyric">A lone world of you and I 🌍</p>
+          <p class="lyric">Where death fears to tread ♾️</p>
+          <p class="lyric">As we forever rule the galaxy 🌌</p>
+        </div>
+
+        <!-- STANZA 6 -->
+        <div class="stanza">
+          <p class="lyric">Your smile energizes me 💪</p>
+          <p class="lyric">as I hold the weight of the skies 🌧️</p>
+          <p class="lyric">Lest it falls down upon us 💏</p>
+        </div>
+
+        <!-- STANZA 7 -->
+        <div class="stanza">
+          <p class="lyric">Dying beside you is heroic 🥇</p>
+          <p class="lyric">Dating you, sweetie, is iconic 🤩</p>
+          <p class="lyric">Meeting you is my lifetime blessing 👩‍❤️‍💋‍👨</p>
+          <p class="lyric">Asking you out was a life-death trial 🥷</p>
+        </div>
+
+        <!-- STANZA 8 -->
+        <div class="stanza">
+          <p class="lyric">Dating you is worth bragging about 🕺</p>
+          <p class="lyric">Marrying you takes me to the moon 👰</p>
+          <p class="lyric">Dying with you is a worthwhile death ❤️</p>
+        </div>
+
+        <!-- STANZA 9 -->
+        <div class="stanza">
+          <p class="lyric">Even if death were to claim you 🙄</p>
+          <p class="lyric">I'll extinguish fires of Hell 💧</p>
+          <p class="lyric">Turn it upside down and 😡</p>
+          <p class="lyric">Reclaim your precious life 🥰</p>
+          <p class="lyric">as I'll trample on its evil King 🥳</p>
+        </div>
+
+        <!-- STANZA 10 -->
+        <div class="stanza">
+          <p class="lyric">You taught me true love 💝</p>
+          <p class="lyric">Void of spoilings and money 💰</p>
+          <p class="lyric">But just full of love itself ❤️</p>
+          <p class="lyric">Love, true like a saint's faith 🤍</p>
+          <p class="lyric">Alien love not of this Earth 👽</p>
+        </div>
+
+        <!-- STANZA 11 -->
+        <div class="stanza">
+          <p class="lyric">So dear as we roam our world 🌎</p>
+          <p class="lyric">I won't be as foolish as Romeo 😄</p>
+          <p class="lyric">Neither will I be like Valentine 🤫</p>
+          <p class="lyric">Who both loved deeply but lost 🥺</p>
+        </div>
+
+        <!-- STANZA 12 -->
+        <div class="stanza">
+          <p class="lyric">But I'll cling to you like glue ☺️</p>
+          <p class="lyric">as we write our sweet love story ✍️</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="card">
+      <h3>📸 Gallery</h3>
+      <p class="section-note">My favorite views.</p>
+
+      <div class="gallery-grid">
+        <div class="photo-slot" data-photo="p1.jpg"></div>
+        <div class="photo-slot" data-photo="p2.jpg"></div>
+        <div class="photo-slot" data-photo="p3.jpg"></div>
+        <div class="photo-slot" data-photo="p4.jpg"></div>
+        <div class="photo-slot" data-photo="p5.jpg"></div>
+        <div class="photo-slot" data-photo="p6.jpg"></div>
+      </div>
+    </section>
+
+    <!-- Games -->
+    <section id="games" class="card">
+      <h3>🎁 Choose & Reveal</h3>
+      <p class="section-note">
+        Pick <b>ONLY ONE</b> card. Once you choose, the other two will lock 😌
+      </p>
+
+      <div class="three-cards" id="threeCards">
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <p class="front-title">Card 1 💌</p>
+              <p class="front-sub">Tap to reveal</p>
+            </div>
+            <div class="flip-back">
+              <p class="back-title">🎉 You got:</p>
+              <p class="back-reward">50k cash + 1hr video call</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <p class="front-title">Card 2 💌</p>
+              <p class="front-sub">Tap to reveal</p>
+            </div>
+            <div class="flip-back">
+              <p class="back-title">🎉 You got:</p>
+              <p class="back-reward">2 sleepover at her place + crazy nights</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <p class="front-title">Card 3 💌</p>
+              <p class="front-sub">Tap to reveal</p>
+            </div>
+            <div class="flip-back">
+              <p class="back-title">🎉 You got:</p>
+              <p class="back-reward">Smartwatch + Barca jersey</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="chosen-note" id="chosenNote">
+        💖 You already chose your card, my love.
+      </div>
+    </section>
+
+    <!-- Heartfelt message -->
+    <section id="message" class="card">
+      <h3>💖 My Heartfelt Message For You</h3>
+
+      <p class="message">
+        Adrina, I want you to know something clearly:
+        <br /><br />
+        I don’t just love you because you’re beautiful — I love you because you are rare.
+        You bring peace to my mind, warmth to my heart, and purpose to my days.
+        <br /><br />
+        Being with you makes me want to grow into a better man, not to impress the world,
+        but to deserve you more.
+        <br /><br />
+        I choose you. I admire you. I respect you. And I’m grateful that life allowed our paths to cross.
+        <br /><br />
+        No matter what happens, you will always be one of the best things that ever happened to me.
+      </p>
+
+      <div class="signature">
+        <p>— Osborne Lawani</p>
+      </div>
+    </section>
+
+    <!-- Final question -->
+    <section id="valentine" class="card final">
+      <h3>🌹 Final Question</h3>
+      <p class="section-note">Now tell me the truth 😌</p>
+
+      <h2 class="big-question">Will you be my Valentine, Adrina? 💘</h2>
+
+      <div class="val-actions">
+        <button class="btn primary" id="yesBtn">YES ❤️</button>
+        <button class="btn danger" id="noBtn">NO 🙃</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Celebration Modal -->
+  <div class="modal" id="modal">
+    <div class="modal-card">
+      <h2>😭❤️ SHE SAID YES!!!</h2>
+      <p>
+        Adrina, you just made my whole world brighter.
+        <br />
+        Happy Valentine’s Day 💐
+      </p>
+      <p class="tiny">Now screenshot this and send it to me 😌</p>
+      <button class="btn primary" id="closeModal">Close</button>
+    </div>
+  </div>
+
+  <!-- Falling hearts -->
+  <div id="hearts"></div>
+
+  <footer class="footer">
+    <p>Made with love by Osborne for Adrina ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
