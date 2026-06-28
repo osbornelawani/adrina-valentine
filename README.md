@@ -1,6 +1,6 @@
 # Project Title
 
-Adrina Valentine
+Faith Valentine
 
 ## Description
 This project is a web application that allows users to experience and celebrate the essence of love on every day of the year.
